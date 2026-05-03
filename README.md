@@ -19,7 +19,7 @@ This project predicts whether a protein is an enzyme or not using machine learni
 
 ### 1. Clone the repo
 ```bash
-git clone <link>
+git clone https://github.com/cuteswetaprasad-gif/protein-enzyme-ml.git
 cd protein-enzyme-ml
 ```
 
